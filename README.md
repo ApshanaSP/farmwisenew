@@ -35,7 +35,12 @@ No MySQL and no Python: the data comes from the team's AWS account and is refres
    with "Filename too long" and leaves an empty folder. `.cache` then holds only placeholders; the AI search model downloads itself, about 280 MB, the first time it is used.)
 3. Copy `.env.aws.example` to `.env` and fill in the two team secrets (`REFRESH_API_KEY`, `AADHAAR_ENCRYPTION_KEY`).
    Ask the project owner for them: they are never in this repo.
-4. Start it:
+4. Start it: on Windows, **double-click `start-fast.bat`** in the `farmwisenew` folder. It checks Node.js, creates `.env`
+   from `.env.aws.example` and opens it in Notepad if the secrets are missing, installs the packages, builds once
+   (several minutes), starts the site and opens http://127.0.0.1:3000 when it is ready. Later starts take seconds.
+   Keep its window open while you use the site.
+
+   On Mac or Linux (or by hand):
    ```bash
    npm install
    npm run dev
